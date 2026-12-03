@@ -6,6 +6,6 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "puppeteer": "^19.6.3"
+    "puppeteer": "^26.0.0"
   }
 }
